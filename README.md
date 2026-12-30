@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.png" width="82" height="82" alt="Repair Logbook label icon"></p>
+<p align="center"><img src="icon.png" width="82" height="82" alt="Repair Logbook label icon"></p>
 <h1 align="center">Repair Logbook</h1>
 <p align="center">A free, offline job tracker for appliance repair shops<br>Android · Windows · English · فارسی</p>
 <p align="center"><a href="README.fa.md">راهنمای فارسی</a> · <a href="docs/GUIDE.md">User guide</a> · <a href="docs/BUILD.md">Build from source</a> · <a href="SECURITY.md">Security</a></p>
