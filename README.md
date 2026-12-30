@@ -21,7 +21,7 @@ Choose the asset for your platform and language under **Releases**. If the repos
 - **Windows** — Run the per-user installer. It includes the x86 .NET 6 desktop runtime. The installer does not carry an Authenticode signature. Windows 7 SP1 is a legacy compatibility target. Both Windows 7 and .NET 6 are out of support. Use a maintained operating system and review dependencies before deployment.
 - **Upgrading from دستگاه‌یار** — Export a full JSON backup first. The new editions have separate storage. Read [Migration](docs/MIGRATION.md) before entering jobs. There is no automatic cloud sync.
 
-![Quick intake in the English Windows edition running under Wine](docs/intake.png)
+![Quick intake in the English Windows edition running under Wine](intake.png)
 
 ## Inside the workshop
 
