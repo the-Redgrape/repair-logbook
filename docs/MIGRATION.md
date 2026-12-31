@@ -1,6 +1,6 @@
 # Moving between versions and languages
 
-[English home](../README.md) · [راهنمای فارسی](../README.fa.md)
+[English home](README.md) · [راهنمای فارسی](README.fa.md)
 
 The English and Persian builds are independent applications. They do not update the earlier app in place. The Android package and signing certificate changed. Windows uses a separate data folder for each new edition.
 
