@@ -1,7 +1,7 @@
-<p align="center"><img src="docs/icon.png" width="82" height="82" alt="نشان دستگاه‌یار"></p>
+<p align="center"><img src="icon.png" width="82" height="82" alt="نشان دستگاه‌یار"></p>
 <h1 align="center">دستگاه‌یار | Repair Logbook</h1>
 <p align="center">دفتر رایگان و آفلاین تعمیرگاه لوازم خانگی برای اندروید و ویندوز</p>
-<p align="center"><a href="README.md">English</a> · <a href="docs/GUIDE.fa.md">راهنمای کار</a> · <a href="docs/MIGRATION.md">انتقال اطلاعات</a> · <a href="docs/BUILD.md">ساخت برنامه</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="GUIDE.fa.md">راهنمای کار</a> · <a href="MIGRATION.md">انتقال اطلاعات</a> · <a href="BUILD.md">ساخت برنامه</a></p>
 
 وقتی مشتری هواپز می‌آورد، نوع دستگاه را انتخاب کنید، عیب را بنویسید و پذیرش را ثبت کنید. لیبل را روی دستگاه بچسبانید. بعداً با اسکن آن می‌توانید پرونده را باز کنید، هزینهٔ قطعه را ثبت کنید یا گزارشی برای مشتری بفرستید.
 
