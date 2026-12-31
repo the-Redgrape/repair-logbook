@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.png" width="90" height="90" alt="Repair Logbook label icon"></p>
 <h1 align="center">Repair Logbook</h1>
 <p align="center">A free, offline job tracker for appliance repair shops<br>Android · Windows · English · فارسی</p>
-<p align="center"><a href="README.fa.md">راهنمای فارسی</a> · <a href="docs/GUIDE.md">User guide</a> · <a href="docs/BUILD.md">Build from source</a> · <a href="SECURITY.md">Security</a></p>
+<p align="center"><a href="docs/README.fa.md">راهنمای فارسی</a> · <a href="docs/GUIDE.md">User guide</a> · <a href="docs/BUILD.md">Build from source</a> · <a href="docs/SECURITY.md">Security</a></p>
 
 A customer brings in an air fryer. Choose **Air fryer**, add the reported fault, save, and put the generated label on the appliance. Scan the label later to see the job, record a part or copy a status update for the customer.
 
